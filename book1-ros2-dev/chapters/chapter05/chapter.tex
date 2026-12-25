@@ -1,0 +1,19 @@
+% 第 5 章：机器人建模、坐标变换与可视化
+% 自动装载 chapter05/section01..03 与可选 outro.tex；无需手工维护节列表。
+
+\chapter{机器人建模、坐标变换与可视化}
+\label{ch:05}
+
+前四章里，Joule 0 的状态和指令还是“数值”：某个话题上的四个关节角、一个限幅后的目标值。要让这些数字在三维空间中表示机械臂的位置，让仿真、真机和 RViz2 对同一个姿态有一致理解，必须先回答三个问题：\textbf{相对于哪个坐标系}、\textbf{原点在哪里}、\textbf{哪个方向为正}。本章从空间位姿和多连杆坐标系约定出发，逐步建立 tf2 坐标变换、URDF/Xacro 模型、关节状态发布与 RViz2 可视化链路。
+
+\begin{introduction}[本章学习目标]
+  \item 用位置、旋转矩阵与齐次变换描述位姿
+  \item 比较旋转矩阵、欧拉角与四元数
+  \item 约定 Joule 0 四个连杆坐标系与关节角
+  \item 完成旋转合成并识别常见约定错误
+  \item 用 tf2 广播、监听静态与动态变换
+  \item 用 URDF/Xacro 描述 Joule 0 主运动链
+  \item 为机器人状态发布与 RViz2 可视化建模
+\end{introduction}
+
+\AutoLoadSections{05}
